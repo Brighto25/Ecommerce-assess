@@ -1,19 +1,9 @@
+import Header from "../components/Header";
 function Home({ products }) {
   return (
     <main className="min-h-screen bg-slate-50 px-4 py-10 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
-        <header className="mb-8 flex items-end justify-between gap-4">
-          <div>
-            <p className="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-teal-600">
-              Your collection
-            </p>
-            <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-              Cart
-            </h1>
-          </div>
-          <p className="text-sm text-slate-500">{products.length} items</p>
-        </header>
-
+        <Header products={products} />
         <section className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {products.map((item) => (
             <article

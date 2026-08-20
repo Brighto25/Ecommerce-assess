@@ -1,4 +1,6 @@
-function Header() {
+import { Link } from 'react-router-dom'
+ 
+function Header({ products }) {
   return (
     <header className="mb-8 flex items-end justify-between gap-4">
       <div>
@@ -9,7 +11,13 @@ function Header() {
           Cart
         </h1>
       </div>
+      <nav>
+
+
+      </nav>
       <p className="text-sm text-slate-500">{products.length} items</p>
     </header>
   );
 }
+
+export default Header
